@@ -1,0 +1,61 @@
+{
+  "name": "Caption Maker",
+  "accent": "#125d78",
+  "category": "Video / Localization",
+  "title": "Make every cue count",
+  "description": "Translate a track, check its protected names and numbers, and export both subtitle formats.",
+  "go": "Check captions",
+  "port": 8312,
+  "fields": [
+    [
+      "source",
+      "SRT, WebVTT or one line per spoken block",
+      "area",
+      "1\n00:00:12,400 --> 00:00:15,600\nMina paid $19.50 for 2 kits.\n\n2\n00:00:16,000 --> 00:00:19,200\nLuis paid $12 for 1 kit."
+    ],
+    [
+      "media",
+      "Optional audio or video · pause alignment",
+      "file",
+      ""
+    ],
+    [
+      "language",
+      "Target",
+      [
+        "Chinese",
+        "Spanish",
+        "English"
+      ],
+      "Chinese"
+    ],
+    [
+      "mode",
+      "Translation",
+      [
+        "Manual",
+        "Gemini"
+      ],
+      "Manual"
+    ],
+    [
+      "names",
+      "Preserve names · comma separated",
+      "text",
+      "Mina, Luis"
+    ],
+    [
+      "offset",
+      "Shift · ms",
+      "number",
+      "0"
+    ],
+    [
+      "translation",
+      "Manual translation · one line per cue",
+      "area",
+      "Mina 买了 2 套，共付 $19.50。\nLuis 买了 1 套，共付 $12。"
+    ]
+  ],
+  "id": "caption-maker"
+}
